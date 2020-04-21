@@ -1,0 +1,1 @@
+* Add "Yes" or "No" options for Roll Again instead of just "no"
